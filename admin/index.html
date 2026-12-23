@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Owner Backend · The Veerman Team</title>
+<link rel="icon" href="../assets/img/estate-logo.png">
+<link rel="stylesheet" href="admin.css?v=1">
+</head>
+<body>
+<div class="login" id="login">
+ <form class="login-card" id="loginForm">
+  <img src="../assets/img/estate-logo.png" alt="Estate Properties">
+  <h1>Owner Backend</h1>
+  <p>The Veerman Team</p>
+  <label for="u">Email</label><input id="u" type="email" value="TheVeermanTeam@eplahomes.com" autocomplete="username">
+  <label for="pw">Password</label><input id="pw" type="password" value="owner-preview" autocomplete="current-password">
+  <button class="btn btn-p" style="width:100%;margin-top:16px" type="submit">Sign In</button>
+  <button class="btn btn-s" style="width:100%;margin-top:10px" type="button" id="previewBtn">One-tap Preview</button>
+ </form>
+</div>
+<div id="shell" hidden>
+ <div class="top"><button class="menu" id="menuBtn" aria-label="Open menu">☰</button><img src="../assets/img/estate-logo.png" alt=""><b id="topTitle">Overview</b></div>
+ <div class="app">
+  <aside class="side" id="side">
+   <div class="sb"><img src="../assets/img/estate-logo.png" alt=""><span>Owner Backend</span></div>
+   <button class="tab on" data-tab="overview">📊 Overview</button>
+   <div class="sgrp">Growth</div>
+   <button class="tab" data-tab="analytics">📈 Site Analytics</button>
+   <button class="tab" data-tab="leads">📥 Leads</button>
+   <button class="tab" data-tab="partials">⏳ Partial Leads</button>
+   <div class="sgrp">Listings</div>
+   <button class="tab" data-tab="properties">🏡 Properties</button>
+   <div class="sp"></div>
+   <a href="../">↗ View website</a>
+   <a href="#" id="logout">Sign out</a>
+   <p class="tc-credit"><span class="tc-mark" aria-hidden="true"></span>Website by TOP Consulting</p>
+  </aside>
+  <main class="main" id="main"></main>
+ </div>
+</div>
+<script src="../assets/data.js?v=1" data-root="../assets/"></script>
+<script src="admin.js?v=1"></script>
+<script src="../assets/top-credit.js"></script>
+</body>
+</html>

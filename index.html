@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Veerman Team · Father &amp; Son Realtors · South Bay &amp; Los Angeles</title>
+<meta name="description" content="The Veerman Team — David and Michael Veerman of Estate Properties, Manhattan Beach. Buy, sell, and representation across the South Bay and Los Angeles.">
+<link rel="icon" href="assets/img/estate-logo.png">
+<link rel="stylesheet" href="assets/site.css?v=1">
+</head>
+<body>
+<header class="hdr">
+ <div class="wrap">
+  <a class="brand" href="#top" aria-label="The Veerman Team home"><img src="assets/img/estate-logo.png" alt="Estate Properties"><span>The Veerman Team</span></a>
+  <nav class="nav" aria-label="Main">
+   <a href="#properties">Properties</a>
+   <a href="#sell">Sell</a>
+   <a href="#areas">Areas</a>
+   <a href="#team">Our Team</a>
+   <a href="#contact">Contact</a>
+   <button class="btn btn-s btn-sm" type="button" data-open="valuation">Home Value</button>
+   <button class="btn btn-p btn-sm" type="button" data-open="consult">Book a Consultation</button>
+  </nav>
+  <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+ </div>
+</header>
+<div class="mnav" id="mnav">
+ <a href="#properties">Properties</a>
+ <a href="#sell">Sell With Us</a>
+ <a href="#areas">Service Areas</a>
+ <a href="#team">Meet David &amp; Michael</a>
+ <a href="#contact">Contact</a>
+ <button class="lnk" type="button" data-open="valuation">Get Your Home Value</button>
+ <button class="lnk" type="button" data-open="consult" style="background:#1f2d44;color:#fff">Book a Consultation</button>
+</div>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div class="rv in">
+   <div class="eyebrow">Father &amp; Son · Estate Properties · Manhattan Beach</div>
+   <h1>Two generations.<br><em>One trusted team.</em></h1>
+   <p class="lead">David and Michael Veerman help families and investors buy and sell throughout the South Bay and Greater Los Angeles — with experience, patience, and personal care.</p>
+   <div class="chips"><span class="chip"><i></i>Buy</span><span class="chip"><i></i>Sell</span><span class="chip"><i></i>Representation</span></div>
+   <div class="cta-row">
+    <button class="btn btn-p" type="button" data-open="consult">Book a Consultation</button>
+    <button class="btn btn-s" type="button" data-open="valuation">Get Your Home Value</button>
+   </div>
+  </div>
+  <div class="hero-art rv in">
+   <div class="hero-photo"><img src="assets/img/team.jpg" alt="David and Michael Veerman, The Veerman Team" width="450" height="550"></div>
+   <div class="float-card fc1"><b>David &amp; Michael</b><small>Father &amp; son REALTORS®</small></div>
+   <div class="float-card fc2"><b>South Bay</b><small>Manhattan Beach office</small></div>
+  </div>
+ </div>
+ <div class="wrap">
+  <div class="stats rv">
+   <div class="stat"><b>20+</b><span>Years of residential &amp; commercial experience</span></div>
+   <div class="stat"><b>100</b><span>Closed sales on the team profile</span></div>
+   <div class="stat"><b>25</b><span>Cities across the South Bay &amp; LA</span></div>
+   <div class="stat"><b>2</b><span>Generations, working side by side</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec soft" id="services">
+ <div class="wrap">
+  <div class="sec-h rv"><div><div class="eyebrow">How we help</div><h2>Buy. Sell. Represented.</h2></div><p class="lead">Full-time father-and-son guidance for every step, from the first showing to the closing table.</p></div>
+  <div class="cards">
+   <div class="card rv"><div class="ico">🔑</div><h3>Buying</h3><p>Buyer representation, from first-time buyers to investors.</p><button class="btn btn-s btn-sm" style="margin-top:14px" type="button" data-open="consult" data-intent="buy">Start Buying</button></div>
+   <div class="card rv"><div class="ico">🏡</div><h3>Selling</h3><p>List with a team that has closed homes across 25 cities.</p><a class="btn btn-s btn-sm" style="margin-top:14px" href="#sell">Sell With Us</a></div>
+   <div class="card rv"><div class="ico">📈</div><h3>Market Valuation</h3><p>Find out what your home could sell for today.</p><button class="btn btn-s btn-sm" style="margin-top:14px" type="button" data-open="valuation">Get Home Value</button></div>
+   <div class="card rv"><div class="ico">📍</div><h3>Local Expertise</h3><p>Torrance, Redondo Beach, Gardena, Lomita, the Peninsula &amp; beyond.</p><a class="btn btn-s btn-sm" style="margin-top:14px" href="#areas">Explore Areas</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="properties">
+ <div class="wrap">
+  <div class="sec-h rv"><div><div class="eyebrow">Properties</div><h2>Step inside every home.</h2></div>
+   <div class="filters" id="filters" role="tablist"><button type="button" class="on" data-f="all">All</button><button type="button" data-f="active">Active</button><button type="button" data-f="sold">Recently Sold</button><button type="button" data-f="sample">Showcase</button></div>
+  </div>
+  <div class="pgrid" id="pgrid"></div>
+  <p class="note-line">Listings and sold prices from CRMLS as shown on The Veerman Team's Estate Properties profile. Cards marked “Sample Listing Preview” show how future listings can be presented.</p>
+ </div>
+</section>
+
+<section class="sec soft" id="areas">
+ <div class="wrap">
+  <div class="sec-h rv"><div><div class="eyebrow">Service areas</div><h2>Rooted in the South Bay.</h2></div><p class="lead">From our Manhattan Beach office to Torrance, the Beach Cities, the Palos Verdes Peninsula, and across Greater Los Angeles.</p></div>
+  <div class="areas rv" id="areasGrid"></div>
+ </div>
+</section>
+
+<section class="sec" id="team">
+ <div class="wrap team">
+  <div class="team-photo rv"><img src="assets/img/team.jpg" alt="David and Michael Veerman" loading="lazy"></div>
+  <div>
+   <div class="rv"><div class="eyebrow">Meet the team</div><h2 style="font-size:clamp(2rem,4.4vw,3.2rem);margin:8px 0 22px">Father &amp; son, side by side.</h2></div>
+   <div class="bios">
+    <article class="bio rv">
+     <div class="role">Father · Sales Associate</div>
+     <h3>David James Veerman</h3>
+     <div class="lic">DRE #01230220 · National Association of Realtors</div>
+     <p>Over 20 years of experience in residential and commercial real estate, and has served hundreds of clients with an outstanding reputation. David is an award-winning REALTOR® and million-dollar producer that has been helping families and investors throughout the South Bay and the rest of Los Angeles.</p>
+     <div class="acts"><a class="btn btn-p btn-sm" href="tel:+13103445958">Call (310) 344-5958</a><a class="btn btn-s btn-sm" href="sms:+13103445958">Text</a><a class="btn btn-s btn-sm" href="mailto:djveerman@eplahomes.com">Email</a></div>
+    </article>
+    <article class="bio rv">
+     <div class="role">Son · Sales Associate</div>
+     <h3>Michael Veerman</h3>
+     <div class="lic">DRE #02066083 · Estate Properties</div>
+     <p>Michael brings an energetic, enthusiastic, and caring attitude to every client relationship. He recognizes the value of trust that they place in him because he understands that buying or selling a home is one of the biggest decisions a person can make. He will skillfully guide you through the process to keep it fluid, successful, and as low-stress as possible.</p>
+     <div class="acts"><a class="btn btn-p btn-sm" href="tel:+13104625340">Call (310) 462-5340</a><a class="btn btn-s btn-sm" href="sms:+13104625340">Text</a><a class="btn btn-s btn-sm" href="mailto:TheVeermanTeam@eplahomes.com">Email</a></div>
+    </article>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec soft" id="sell">
+ <div class="wrap sell">
+  <div>
+   <div class="rv"><div class="eyebrow">Sell with us</div><h2 style="font-size:clamp(2rem,4.4vw,3.2rem);margin:8px 0 14px">Have us represent your sale.</h2><p class="lead" style="margin-bottom:24px">David and Michael represent sellers from pricing to closing — including homes across North Torrance, Lomita, and Beverly Hills.</p></div>
+   <div class="steps rv">
+    <div class="step"><div><h3>Listing Consultation</h3><p>We walk your home, listen to your goals, and map out your timeline.</p></div></div>
+    <div class="step"><div><h3>Pricing &amp; Preparation</h3><p>A market valuation and a prep plan to present your home at its best.</p></div></div>
+    <div class="step"><div><h3>Marketing &amp; Showings</h3><p>Professional photos, listing exposure, and showings coordinated for you.</p></div></div>
+    <div class="step"><div><h3>Offers &amp; Negotiation</h3><p>We review every offer with you and negotiate on your behalf.</p></div></div>
+    <div class="step"><div><h3>Escrow to Closing</h3><p>Inspections, contingencies, and paperwork managed through closing.</p></div></div>
+   </div>
+  </div>
+  <div class="sell-cta rv">
+   <div class="eyebrow">Seller representation</div>
+   <h3>Ready to sell?</h3>
+   <p>Start with your home's value, or book a listing consultation to have The Veerman Team represent your sale.</p>
+   <div class="cta-row">
+    <button class="btn btn-s" type="button" data-open="valuation">Request a Home Valuation</button>
+    <button class="btn btn-p" type="button" data-open="seller">Book a Listing Consultation</button>
+   </div>
+   <div class="ctx" style="margin-top:18px;margin-bottom:0"><img src="assets/img/properties/sold-177th.jpg" alt="3826 177th Street, Torrance"><div><b>3826 177th Street, Torrance</b><small>Listed at $899,000 · Sold for $890,000 · Dec 2026</small></div></div>
+   <div class="ctx" style="margin-top:10px;margin-bottom:0"><img src="assets/img/properties/sold-taylor.jpg" alt="17040 Taylor Court, Torrance"><div><b>17040 Taylor Court, Torrance</b><small>Listed at $1,100,000 · Sold for $1,155,000 · Aug 2026</small></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="contact">
+ <div class="wrap">
+  <div class="sec-h rv"><div><div class="eyebrow">Contact</div><h2>Talk to David or Michael.</h2></div></div>
+  <div class="contact-grid">
+   <div class="cc rv"><small>The Veerman Team</small><b>310-937-5700</b><p>TheVeermanTeam@eplahomes.com</p><div class="acts"><a class="btn btn-p btn-sm" href="tel:+13109375700">Call</a><a class="btn btn-s btn-sm" href="mailto:TheVeermanTeam@eplahomes.com">Email</a></div></div>
+   <div class="cc rv"><small>David Veerman · DRE #01230220</small><b>(310) 344-5958</b><p>Cell · djveerman@eplahomes.com</p><div class="acts"><a class="btn btn-p btn-sm" href="tel:+13103445958">Call</a><a class="btn btn-s btn-sm" href="sms:+13103445958">Text</a></div></div>
+   <div class="cc rv"><small>Estate Properties · Manhattan Beach</small><b>1401 Highland Ave.</b><p>Manhattan Beach, CA 90266</p><div class="acts"><a class="btn btn-s btn-sm" href="https://maps.google.com/?q=1401+Highland+Ave,+Manhattan+Beach,+CA+90266" target="_blank" rel="noopener">Directions</a><button class="btn btn-p btn-sm" type="button" data-open="consult">Book a Consultation</button></div></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="ftr">
+ <div class="wrap">
+  <div class="ftr-grid">
+   <div><img class="logo" src="assets/img/estate-logo.png" alt="Estate Properties"><p><b style="color:#1d1d1f">The Veerman Team</b><br>David James Veerman · DRE #01230220<br>Michael Veerman · DRE #02066083<br>Estate Properties · Broker DRE #01879720</p></div>
+   <div><h4>Office</h4><ul><li>1401 Highland Ave.</li><li>Manhattan Beach, CA 90266</li><li><a href="tel:+13109375700">310-937-5700</a></li><li><a href="mailto:TheVeermanTeam@eplahomes.com">TheVeermanTeam@eplahomes.com</a></li></ul></div>
+   <div><h4>Explore</h4><ul><li><a href="#properties">Properties</a></li><li><a href="#sell">Sell With Us</a></li><li><a href="#" data-open="valuation">Home Valuation</a></li><li><a href="#" data-open="consult">Book a Consultation</a></li><li><a href="admin/">Owner Login</a></li></ul></div>
+  </div>
+  <div class="compliance">
+   <div style="display:flex;gap:10px;align-items:center"><span class="eq" aria-label="Equal Housing Opportunity">≡</span><span>Equal Housing Opportunity. All real estate advertised herein is subject to the Federal Fair Housing Act.</span></div>
+   <div>Listing information is deemed reliable but not guaranteed and should be independently verified. Cards marked “Sample Listing Preview” are illustrative presentation examples, not properties offered for sale.</div>
+  </div>
+  <div class="ftr-bottom"><span>© 2026 The Veerman Team · Estate Properties</span><span class="tc-credit"><span class="tc-mark" aria-hidden="true"></span>Website by TOP Consulting</span></div>
+ </div>
+</footer>
+
+<script src="assets/data.js?v=1" data-root="assets/"></script>
+<script src="assets/site.js?v=1" data-root=""></script>
+<script src="assets/top-credit.js"></script>
+</body>
+</html>
