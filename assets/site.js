@@ -219,7 +219,7 @@ function renderDetail(){
     '<section><h2>Neighborhood</h2><p class="desc"><b>'+esc(p.area)+'</b> — '+esc(p.hood)+'</p></section>'+
     (p.agents?'<p class="agent-line">'+esc(p.agents)+'. Listing data courtesy of CRMLS.</p>':'<p class="agent-line">Sample Listing Preview — an illustrative presentation example, not a property offered for sale.</p>')+
    '</div>'+
-   '<aside class="side-card"><div class="team-mini"><img src="'+ROOT+'assets/img/team.jpg" alt="David and Michael Veerman"><div><b>The Veerman Team</b><br><small style="color:#515154">David &amp; Michael Veerman · Estate Properties</small></div></div>'+
+   '<aside class="side-card"><div class="team-mini"><img src="'+ROOT+'img/team.jpg" alt="David and Michael Veerman"><div><b>The Veerman Team</b><br><small style="color:#515154">David &amp; Michael Veerman · Estate Properties</small></div></div>'+
     '<h3>'+(p.kind==='sold'?'Interested in similar homes?':'Interested in this home?')+'</h3><p>Reach David or Michael directly.</p>'+
     '<button class="btn btn-p" type="button" data-inq="tour" data-prop="'+esc(p.id)+'">'+tourLabel+'</button>'+
     '<button class="btn btn-t" type="button" data-inq="question" data-prop="'+esc(p.id)+'">Ask the Team About This Home</button>'+
