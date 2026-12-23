@@ -1,12 +1,12 @@
 /* The Veerman Team — public site interactions */
 (function(){
 'use strict';
-var VT=window.VT, BIZ=VT.BIZ, ROOT=VT.ROOT;
+var VT=window.VT, BIZ=VT.BIZ, ROOT=VT.ROOT, SITE_ROOT=(document.currentScript&&document.currentScript.getAttribute('data-root'))||'';
 var PAGE=document.body.getAttribute('data-page')||'home';
 function $(s,r){return (r||document).querySelector(s)}
 function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
-function propUrl(id){return ROOT+'property/?p='+encodeURIComponent(id)}
+function propUrl(id){return SITE_ROOT+'property/?p='+encodeURIComponent(id)}
 function pTitle(p){return p.kind==='sample'?p.address:p.address+', '+p.city.replace(/ \d{5}$/,'')}
 
 /* ---------- analytics ---------- */
@@ -204,7 +204,7 @@ function renderDetail(){
   var priceBlock=p.kind==='sample'?'<div class="price-lg" style="font-size:1.3rem">Contact for details</div>':'<div class="price-lg"><small>'+esc(p.priceLabel)+'</small>'+esc(p.price)+'</div>';
   var facts=[];
   if(p.mls)facts.push('MLS# '+esc(p.mls));if(p.closed)facts.push('Closed '+esc(p.closed));if(p.dom&&p.kind==='active')facts.push(esc(p.dom)+' days on market');
-  pd.innerHTML='<div class="pd-top"><div class="wrap"><a class="back" href="'+ROOT+'#properties">‹ All Properties</a><div class="r"><a class="btn btn-s btn-sm pd-call" href="tel:'+BIZ.david.tel+'">Call</a><button class="btn btn-p btn-sm" type="button" data-inq="tour" data-prop="'+esc(p.id)+'">'+tourLabel+'</button></div></div></div>'+
+  pd.innerHTML='<div class="pd-top"><div class="wrap"><a class="back" href="'+SITE_ROOT+'#properties">‹ All Properties</a><div class="r"><a class="btn btn-s btn-sm pd-call" href="tel:'+BIZ.david.tel+'">Call</a><button class="btn btn-p btn-sm" type="button" data-inq="tour" data-prop="'+esc(p.id)+'">'+tourLabel+'</button></div></div></div>'+
   '<div class="wrap" style="padding-top:18px">'+
    '<div class="gal" id="gal"><img id="galImg" src="'+esc(p.photos[0])+'" alt="'+esc(pTitle(p))+'"><span class="pill '+p.kind+'">'+esc(p.tag)+'</span>'+
     (p.photos.length>1?'<button class="nav-b prev" type="button" aria-label="Previous photo">‹</button><button class="nav-b next" type="button" aria-label="Next photo">›</button>':'')+
